@@ -1,0 +1,14 @@
+Control
+Node2D
+AudioStreamPlayer2D
+Panel
+Sprite2D
+Button
+Label
+VSeparator
+AnimatedSprite2D
+AnimationPlayer
+WorldEnvironment
+Timer
+Marker2D
+CollisionShape2D

@@ -1,0 +1,355 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796418503
+background.tscn::PackedScene::6116142302265582995::1796344916::0::1::::<><><>0<>0<><>::uid://cdbskwmdcovgo::::res://art/JN tile-1.png (4).png
+blipSelect.wav::AudioStreamWAV::8184658237593002555::1796001359::1796001353::1::::<><><>0<>0<>ffdf13149fe9ac0cb4f7753cd249ce6a<>res://.godot/imported/blipSelect.wav-d8da24d1e825df735e6b1d2ef17d7025.sample::
+boxing_glove.gd::GDScript::5820544424838876370::1795897856::0::1::::<>Sprite2D<><>0<>0<><>::
+brogotkilled sfx.mp3::AudioStreamMP3::2175423359769343212::1795999593::1795999593::1::::<><><>0<>0<>2f32808f6c6838c2b14af65c4c03bc05<>res://.godot/imported/brogotkilled sfx.mp3-19f14fdc0e59ded87ad0706ce32904ea.mp3str::
+can_deploy_ui.gd::GDScript::8166871680870560956::1796345935::0::1::::<>Node2D<><>0<>0<><>::
+can_deploy_ui.tscn::PackedScene::6784848409643506270::1796346025::0::1::::<><><>0<>0<><>::uid://domdgh86nmq2w::::res://can_deploy_ui.gd<>uid://cap883i67krgi::::res://art/jugglernaut ball-3.png.png<>uid://dtcntj6er8kuv::::res://art/jugglernaut ball-2.png.png<>uid://dqfd6wllj2nmf::::res://pickupCoin.wav
+combo_label.gd::GDScript::1144632258162963174::1796173451::0::1::::<>Label<><>0<>0<><>::
+death_screen.gd::GDScript::4985826543199260827::1796418384::0::1::::<>Control<><>0<>0<><>::
+death_screen.tscn::PackedScene::9185783534668912350::1796418383::0::1::::<><><>0<>0<><>::uid://cdbf3m7fh7aed::::res://death_screen.gd<>uid://usacbp08yeij::::res://art/Ticketing.ttf<>uid://ckl465ynnamnh::::res://youhavediedbg.png<>uid://ds35r10581sls::::res://show_score.gd<>uid://dr6t5orlwvpaf::::res://sfx_playerdeath.mp3
+enemy.gd::GDScript::3385704293743397275::1796334990::0::1::::<>CharacterBody2D<><>0<>0<><>::
+enemy.tscn::PackedScene::1747582895616386216::1796334990::0::1::::<><><>0<>0<><>::uid://boicb4wdfchyp::::res://enemy.gd<>uid://44t3mfsbdor::::res://art/jugglernaut enemy-1.png (1).png<>uid://cfuq7ydp1jjms::::res://art/jugglernaut enemy-1.png (2).png<>uid://c7xnrx6iw273l::::res://art/jugglernaut enemy-1.png (3).png<>uid://cew0s7ktd3uuf::::res://enemyhurt1.wav<>uid://clldfa2gj0we4::::res://art/jugglernaut enemy-3.png (1).png
+enemyhurt1.wav::AudioStreamWAV::5100564818700751597::1796000339::1796000555::1::::<><><>0<>0<>dfe36b21568acfb7ac5e740a9b0695d9<>res://.godot/imported/enemyhurt1.wav-3fcbb9d099e0cddbf4293058c6b36146.sample::
+enemyhurt2.wav::AudioStreamWAV::9133396564517096984::1796000262::1796000565::1::::<><><>0<>0<>82797e832259aaf00120548efc07d298<>res://.godot/imported/enemyhurt2.wav-c2ebc19a63579b1254ea8455e48117d2.sample::
+enemy_spawner.gd::GDScript::5788222139876002632::1795989663::0::1::::<>Node2D<><>0<>0<><>::
+enemy_spawners.tscn::PackedScene::324302836609242555::1795971754::0::1::::<><><>0<>0<><>::uid://cop4f47tjm2ee::::res://enemy_spawner.gd<>uid://y5so125ncmii::::res://enemy.tscn
+game.tscn::PackedScene::4607159767076524649::1796344995::0::1::::<><><>0<>0<><>::uid://bn45odana3go4::::res://player.tscn<>uid://d2byg41qewdl4::::res://slash.tscn<>uid://y5so125ncmii::::res://enemy.tscn<>uid://ywxl4eoh4g16::::res://paddleball.tscn<>uid://by1ii352ihwb4::::res://walls.tscn<>uid://ctex78qllaw2v::::res://background.tscn<>uid://c7ays6y5jpmo::::res://JUGGLERNAUT OST.mp3<>uid://c3wvpyds0i6ek::::res://can_deploy_ui.tscn<>uid://dx4qmhv6evwk5::::res://score.tscn<>uid://evdhqyfht7pv::::res://enemy_spawners.tscn
+global.gd::GDScript::524974829246094018::1796345905::0::1::::<>Node2D<><>0<>0<><>::
+globalscore.gd::GDScript::6098755679225485677::1796001678::0::1::::<>Label<><>0<>0<><>::
+icon.svg::CompressedTexture2D::855711789435656480::1795234044::1795234050::1::::<><><>0<>0<>82bf8bd7d4b7c90a0e820776c9b5f7c0<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+jugglernaut hitback sfx.mp3::AudioStreamMP3::8547328509507715192::1795832630::1795832630::1::::<><><>0<>0<>c580beaf35f0f01430f320ec5625447c<>res://.godot/imported/jugglernaut hitback sfx.mp3-4c0891b589771aac43791118913cb7fc.mp3str::
+JUGGLERNAUT OST (menu).mp3::AudioStreamMP3::6934138626274002751::1795923915::1795923915::1::::<><><>0<>0<>22373805b4e3d896d199da5d83ca61b6<>res://.godot/imported/JUGGLERNAUT OST (menu).mp3-7ba199cbbf523fa232d6605467d31f35.mp3str::
+JUGGLERNAUT OST.mp3::AudioStreamMP3::206481628899846346::1795836916::1795836943::1::::<><><>0<>0<>0e3def362fd131bf9e7da91dc43ac2e5<>res://.godot/imported/JUGGLERNAUT OST.mp3-bc498d89c3121fa1cbb771dd468fb590.mp3str::
+main menu.tscn::PackedScene::2149780163707002583::1796346179::0::1::::<><><>0<>0<><>::uid://dovrlsvir5avw::::res://main_menu.gd<>uid://cqlheht6yn2lj::::res://art/JUGGLERNAUT TITLE SCREEN.jpg<>uid://usacbp08yeij::::res://art/Ticketing.ttf<>uid://c517irdk11tln::::res://JUGGLERNAUT OST (menu).mp3<>uid://douyei66kldl8::::res://blipSelect.wav
+main_menu.gd::GDScript::8186310605705571872::1796001434::0::1::::<>Control<><>0<>0<><>::
+paddleball.gd::GDScript::1928261108408206675::1796349438::0::1::::<>CharacterBody2D<><>0<>0<><>::
+paddleball.tscn::PackedScene::1731366222471644611::1796349188::0::1::::<><><>0<>0<><>::uid://2qcgcu6mcksx::::res://paddleball.gd<>uid://s6ea60tx6x7t::::res://art/jugglernaut ball-1.png.png<>uid://dt1nitbvalffc::::res://jugglernaut hitback sfx.mp3<>uid://ba7bg3t4kphqt::::res://sfx_release.mp3
+pickupCoin.wav::AudioStreamWAV::8292844121666916441::1796345151::1796345152::1::::<><><>0<>0<>f4d44479d0aeddaea5f12b0ab3e8f2f8<>res://.godot/imported/pickupCoin.wav-be680aecee3c783d1a9d6ac216aac9ba.sample::
+player.gd::GDScript::4807139910276222813::1796334810::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.gdshader::Shader::3671670585912393665::1796079650::0::1::::<><><>0<>0<><>::
+player.tscn::PackedScene::3360589274914736913::1796334858::0::1::::<><><>0<>0<><>::uid://caqu5le11lr78::::res://player.gd<>uid://5m6jvd83ehst::::res://art/jugglernaut player-1.png (2).png<>uid://liulff4cp8u::::res://weapon_code.gd<>uid://d24m4wywuwgi5::::res://art/fist jugglernaut-1.png (1).png<>uid://dd5nvkx2malq1::::res://art/jugglernaut player-2.png.png<>uid://dcwtpcgrds7tt::::res://art/paddle 1-1.png.png<>uid://co6rrs3cd61d3::::res://boxing_glove.gd<>uid://cyc5ss2rrl4g6::::res://art/jugglernaut player-3.png.png<>uid://ywxl4eoh4g16::::res://paddleball.tscn<>uid://ba7bg3t4kphqt::::res://sfx_release.mp3<>uid://dgsmlirjag21g::::res://player_camera.gd<>uid://7i1e6fjss6pa::::res://sfx_punch.mp3<>uid://6eiaflvjf3y8::::res://sfx_miss.mp3
+player_camera.gd::GDScript::7618302606984387830::1796174193::0::1::::<>Camera2D<><>0<>0<><>::
+score.gd::GDScript::1748968281241610505::1796001966::0::1::::<>Label<><>0<>0<><>::
+score.tscn::PackedScene::8834465712551942098::1796260202::0::1::::<><><>0<>0<><>::uid://hqki2do1hu55::::res://global.gd<>uid://y6hitne8k2s0::::res://score.gd<>uid://usacbp08yeij::::res://art/Ticketing.ttf<>uid://qkp6qr3c4osc::::res://combo_label.gd
+sfx_enemypunch.mp3::AudioStreamMP3::4301418249227734993::1795999913::1795999913::1::::<><><>0<>0<>6e78bbb63a873c1ed7ed9763c5eeb5f3<>res://.godot/imported/sfx_enemypunch.mp3-c02ec02b2ec8efc340351b5afa148af7.mp3str::
+sfx_miss.mp3::AudioStreamMP3::2184597680313374681::1795836162::1795836162::1::::<><><>0<>0<>e3214faf8f36d29d76f7aa8f9645af2c<>res://.godot/imported/sfx_miss.mp3-b6cef9740c7e100f50a3fc3b8e963e48.mp3str::
+sfx_playerdeath.mp3::AudioStreamMP3::8417676062100025321::1796418503::1796418503::1::::<><><>0<>0<>a176e7612fb084248c30715a636e50af<>res://.godot/imported/sfx_playerdeath.mp3-4a9dca2b5f05f67aea0ca9228005ce79.mp3str::
+sfx_punch.mp3::AudioStreamMP3::2264145439818655370::1795835608::1795835609::1::::<><><>0<>0<>6edc70a475607df30cda67a3dfe76576<>res://.godot/imported/sfx_punch.mp3-65d4a0cbf04d2220d255781c06635728.mp3str::
+sfx_release.mp3::AudioStreamMP3::2452553704915886535::1795835396::1795835397::1::::<><><>0<>0<>c5c028ed6371b36f56417c4b3dcc2f15<>res://.godot/imported/sfx_release.mp3-b71945649806ed44ba18eb0ce1b13dc4.mp3str::
+sfx_return.mp3::AudioStreamMP3::7223142175755801781::1795834757::1795834758::1::::<><><>0<>0<>4aecd74310bff4e3b27168e4db459364<>res://.godot/imported/sfx_return.mp3-5f5e0537329cdb5c5ab0fcdb81bc2d07.mp3str::
+show_score.gd::GDScript::8482317087592356016::1796334941::0::1::::<>Label<><>0<>0<><>::
+slash.gd::GDScript::789260735776370608::1796258802::0::1::::<>Node2D<><>0<>0<><>::
+slash.tscn::PackedScene::9057894693725311503::1796349188::0::1::::<><><>0<>0<><>::uid://lilakn71l51m::::res://slash.gd<>uid://5v2qjwlnhjtt::::res://art/slash.png<>uid://usacbp08yeij::::res://art/Ticketing.ttf<>uid://dt1nitbvalffc::::res://jugglernaut hitback sfx.mp3<>uid://d3ejybkneqc21::::res://enemyhurt2.wav
+walls.tscn::PackedScene::4125128293140487599::1796344834::0::1::::<><><>0<>0<><>::uid://b011mxbiayr40::::res://art/JN tile-2.png.png
+weapon_code.gd::GDScript::23230192861788786::1796345990::0::1::::<>Node2D<><>0<>0<><>::
+youhavediedbg.png::CompressedTexture2D::5499255724846320225::1796333251::1796333252::1::::<><><>0<>0<>fa556d65533690d6f65f09b8f08567fe<>res://.godot/imported/youhavediedbg.png-4a260420821699d03ea269311a0555e4.ctex::
+::res://addons/::1796000836
+::res://addons/juicee/::1796000841
+JuiceeEffect.svg::CompressedTexture2D::8566025909263795775::1796000836::1796000841::1::::<><><>0<>0<>90a8d6ebb1b45f2614bdf8b86103d936<>res://.godot/imported/JuiceeEffect.svg-965f24e2eb34c5ef3aca61c8be6b0187.ctex::
+LICENSE.md::TextFile::-1::1796000836::0::1::::<><><>0<>0<><>::
+plugin.cfg::TextFile::-1::1796000840::0::1::::<><><>0<>0<><>::
+plugin.gd::GDScript::7677634409228383966::1796000840::0::1::::<>EditorPlugin<><>0<>1<><>::
+::res://addons/juicee/core/::1796000836
+juicee.gd::GDScript::4416047183983360540::1796000836::0::1::::<>Node<><>0<>0<><>::
+juicee_accessibility.gd::GDScript::1136672447474661753::1796000836::0::1::::JuiceeAccessibility<>RefCounted<><>0<>0<><>::
+juicee_beat_clock.gd::GDScript::6225515716526173232::1796000836::0::1::::JuiceeBeatClock<>Node<><>0<>0<><>::
+juicee_effect_catalog.gd::GDScript::1727891051322876313::1796000836::0::1::::JuiceeEffectCatalog<>RefCounted<><>0<>0<><>::
+juicee_haptics.gd::GDScript::6665718772615703546::1796000836::0::1::::JuiceeHaptics<>Node<><>0<>1<><>::
+juicee_live_tune.gd::GDScript::8627490915857106697::1796000836::0::1::::JuiceeLiveTune<>RefCounted<><>0<>0<><>::
+juicee_node_pool.gd::GDScript::2225804800117879321::1796000836::0::1::::JuiceeNodePool<>RefCounted<><>0<>1<><>::
+juicee_player.gd::GDScript::8040871385472658569::1796000836::0::1::::JuiceePlayer<>Node<><>0<>1<><>::
+juicee_sequence.gd::GDScript::1541742279078002226::1796000836::0::1::::JuiceeSequence<>Resource<><>0<>1<><>::
+juicee_state_stack.gd::GDScript::820154200761665661::1796000836::0::1::::JuiceeStateStack<>RefCounted<><>0<>1<><>::
+::res://addons/juicee/core/audio/::1796000836
+juicee_sfxr.gd::GDScript::7301244354866245849::1796000836::0::1::::JuiceeSfxr<>RefCounted<><>0<>1<><>::
+::res://addons/juicee/csharp/::1796000836
+::res://addons/juicee/editor/::1796000837
+juicee_context_menu_plugin.gd::GDScript::1337741777062070482::1796000836::0::1::::<>EditorContextMenuPlugin<><>0<>1<><>::
+juicee_debugger_plugin.gd::GDScript::5655259894385520237::1796000836::0::1::::JuiceeDebuggerPlugin<>EditorDebuggerPlugin<><>0<>1<><>::
+juicee_editor_util.gd::GDScript::5780865573464273586::1796000836::0::1::::JuiceeEditorUtil<>RefCounted<><>0<>1<><>::
+juicee_graph_block.gd::GDScript::1987458890675889691::1796000836::0::1::::JuiceeGraphBlock<>GraphNode<><>0<>1<><>::
+juicee_graph_editor.gd::GDScript::3700771913893439130::1796000837::0::1::::JuiceeGraphEditor<>Control<><>0<>1<><>::
+juicee_hover_panel.gd::GDScript::8753095959571670273::1796000837::0::1::::JuiceeHoverPanel<>PanelContainer<><>0<>1<><>::
+juicee_inspector_plugin.gd::GDScript::8652462754725991762::1796000837::0::1::::JuiceeInspectorPlugin<>EditorInspectorPlugin<><>0<>1<><>::
+juicee_nodepath_field.gd::GDScript::1638640411966502639::1796000837::0::1::::JuiceeNodePathField<>LineEdit<><>0<>1<><>::
+juicee_property_panel.gd::GDScript::8097754362663046528::1796000837::0::1::::JuiceePropertyPanel<>RefCounted<><>0<>1<><>::
+juicee_updater.gd::GDScript::6985207540946125069::1796000837::0::1::::JuiceeUpdater<>Node<><>0<>1<><>::
+juicee_update_prompt.gd::GDScript::668853250710336839::1796000837::0::1::::JuiceeUpdatePrompt<>Node<><>0<>1<><>::
+::res://addons/juicee/effects/::1796000839
+add_force_effect.gd::GDScript::5010949706534315116::1796000837::0::1::::JuiceeAddForceEffect<>JuiceeEffect<><>0<>1<><>::
+afterimage_effect.gd::GDScript::2752500791054923395::1796000837::0::1::::JuiceeAfterimageEffect<>JuiceeEffect<><>0<>1<><>::
+ambient_flash_effect.gd::GDScript::9077756299188594807::1796000837::0::1::::JuiceeAmbientFlashEffect<>JuiceeEffect<><>0<>1<><>::
+animation_player_effect.gd::GDScript::3210984329830374720::1796000837::0::1::::JuiceeAnimationPlayerEffect<>JuiceeEffect<><>0<>1<><>::
+animation_tree_effect.gd::GDScript::7312927311055535734::1796000837::0::1::::JuiceeAnimationTreeEffect<>JuiceeEffect<><>0<>1<><>::
+audio_source_3d_effect.gd::GDScript::4431376174553442746::1796000837::0::1::::JuiceeAudioSource3DEffect<>JuiceeEffect<><>0<>1<><>::
+auto_destruct_effect.gd::GDScript::616741595330747075::1796000837::0::1::::JuiceeAutoDestructEffect<>JuiceeEffect<><>0<>1<><>::
+beat_sync_effect.gd::GDScript::7095172855001158049::1796000837::0::1::::JuiceeBeatSyncEffect<>JuiceeEffect<><>0<>1<><>::
+bloom_effect.gd::GDScript::8072397847913208707::1796000837::0::1::::JuiceeBloomEffect<>JuiceeEffect<><>0<>1<><>::
+blur_effect.gd::GDScript::3748361957894129272::1796000837::0::1::::JuiceeBlurEffect<>JuiceeEffect<><>0<>1<><>::
+bounce_effect.gd::GDScript::7062293181928125290::1796000837::0::1::::JuiceeBounceEffect<>JuiceeEffect<><>0<>1<><>::
+breathe_effect.gd::GDScript::52437420574549563::1796000837::0::1::::JuiceeBreatheEffect<>JuiceeEffect<><>0<>1<><>::
+burst_effect.gd::GDScript::5933463220288615009::1796000837::0::1::::JuiceeBurstEffect<>JuiceeEffect<><>0<>1<><>::
+button_punch_effect.gd::GDScript::7687121400316995902::1796000837::0::1::::JuiceeButtonPunchEffect<>JuiceeEffect<><>0<>1<><>::
+camera_bob_effect.gd::GDScript::7579180164030186147::1796000837::0::1::::JuiceeCameraBobEffect<>JuiceeEffect<><>0<>1<><>::
+camera_follow_effect.gd::GDScript::6385372188147635588::1796000837::0::1::::JuiceeCameraFollowEffect<>JuiceeEffect<><>0<>1<><>::
+camera_rotation_effect.gd::GDScript::5589586786132913404::1796000837::0::1::::JuiceeCameraRotationEffect<>JuiceeEffect<><>0<>1<><>::
+chain_effect.gd::GDScript::8462989603508933002::1796000837::0::1::::JuiceeChainEffect<>JuiceeEffect<><>0<>1<><>::
+chromatic_effect.gd::GDScript::1885832685575689653::1796000837::0::1::::JuiceeChromaticEffect<>JuiceeEffect<><>0<>1<><>::
+cinematic_bars_effect.gd::GDScript::6166541020980522996::1796000837::0::1::::JuiceeCinematicBarsEffect<>JuiceeEffect<><>0<>1<><>::
+color_cycle_effect.gd::GDScript::3109423899539783020::1796000837::0::1::::JuiceeColorCycleEffect<>JuiceeEffect<><>0<>1<><>::
+color_grade_effect.gd::GDScript::1485793713266391605::1796000837::0::1::::JuiceeColorGradeEffect<>JuiceeEffect<><>0<>1<><>::
+confetti_effect.gd::GDScript::2316979392243641096::1796000837::0::1::::JuiceeConfettiEffect<>JuiceeEffect<><>0<>1<><>::
+crack_effect.gd::GDScript::5322229711454443134::1796000837::0::1::::JuiceeCrackEffect<>JuiceeEffect<><>0<>1<><>::
+damage_number_effect.gd::GDScript::6884166431886223035::1796000837::0::1::::JuiceeDamageNumberEffect<>JuiceeEffect<><>0<>1<><>::
+debug_log_effect.gd::GDScript::2248474697544405834::1796000837::0::1::::JuiceeDebugLogEffect<>JuiceeEffect<><>0<>1<><>::
+delay_effect.gd::GDScript::8004601163471180406::1796000837::0::1::::JuiceeDelayEffect<>JuiceeEffect<><>0<>1<><>::
+depth_of_field_effect.gd::GDScript::4157073621317115359::1796000837::0::1::::JuiceeDepthOfFieldEffect<>JuiceeEffect<><>0<>1<><>::
+directional_shake_effect.gd::GDScript::142188200714857344::1796000837::0::1::::JuiceeDirectionalShakeEffect<>JuiceeEffect<><>0<>1<><>::
+distortion_effect.gd::GDScript::623645939846631000::1796000837::0::1::::JuiceeDistortionEffect<>JuiceeEffect<><>0<>1<><>::
+emit_signal_effect.gd::GDScript::4809001969310878767::1796000837::0::1::::JuiceeEmitSignalEffect<>JuiceeEffect<><>0<>1<><>::
+explosion_push_effect.gd::GDScript::3362166012555688508::1796000837::0::1::::JuiceeExplosionPushEffect<>JuiceeEffect<><>0<>1<><>::
+fade_effect.gd::GDScript::2481589995407258472::1796000837::0::1::::JuiceeFadeEffect<>JuiceeEffect<><>0<>1<><>::
+film_grain_effect.gd::GDScript::6155878617135750115::1796000837::0::1::::JuiceeFilmGrainEffect<>JuiceeEffect<><>0<>1<><>::
+flash_effect.gd::GDScript::2347696143460360958::1796000837::0::1::::JuiceeFlashEffect<>JuiceeEffect<><>0<>1<><>::
+flicker_effect.gd::GDScript::4177829755114076858::1796000837::0::1::::JuiceeFlickerEffect<>JuiceeEffect<><>0<>1<><>::
+flip_effect.gd::GDScript::4843493984540950462::1796000838::0::1::::JuiceeFlipEffect<>JuiceeEffect<><>0<>1<><>::
+floating_text_effect.gd::GDScript::618941188783798792::1796000838::0::1::::JuiceeFloatingTextEffect<>JuiceeEffect<><>0<>1<><>::
+fov_3d_effect.gd::GDScript::4648816162961414692::1796000838::0::1::::JuiceeFOV3DEffect<>JuiceeEffect<><>0<>1<><>::
+freeze_frame_effect.gd::GDScript::8623671348431021853::1796000838::0::1::::JuiceeFreezeFrameEffect<>JuiceeEffect<><>0<>1<><>::
+glitch_effect.gd::GDScript::9075127621707219228::1796000838::0::1::::JuiceeGlitchEffect<>JuiceeEffect<><>0<>1<><>::
+glow_pulse_effect.gd::GDScript::3307037791852057560::1796000838::0::1::::JuiceeGlowPulseEffect<>JuiceeEffect<><>0<>1<><>::
+gravity_shift_effect.gd::GDScript::7666920745132819358::1796000838::0::1::::JuiceeGravityShiftEffect<>JuiceeEffect<><>0<>1<><>::
+heartbeat_effect.gd::GDScript::4633986778489477130::1796000838::0::1::::JuiceeHeartbeatEffect<>JuiceeEffect<><>0<>1<><>::
+hit_spark_effect.gd::GDScript::4770220698923993116::1796000838::0::1::::JuiceeHitSparkEffect<>JuiceeEffect<><>0<>1<><>::
+hit_stop_effect.gd::GDScript::3656908394623077777::1796000838::0::1::::JuiceeHitStopEffect<>JuiceeEffect<><>0<>1<><>::
+hop_effect.gd::GDScript::3796739546060315675::1796000838::0::1::::JuiceeHopEffect<>JuiceeEffect<><>0<>1<><>::
+impact_ring_effect.gd::GDScript::9139910478284402540::1796000838::0::1::::JuiceeImpactRingEffect<>JuiceeEffect<><>0<>1<><>::
+impulse_effect.gd::GDScript::7570795440063971734::1796000838::0::1::::JuiceeImpulseEffect<>JuiceeEffect<><>0<>1<><>::
+instantiate_effect.gd::GDScript::5374983995147158049::1796000838::0::1::::JuiceeInstantiateEffect<>JuiceeEffect<><>0<>1<><>::
+jelly_wobble_effect.gd::GDScript::3350764434120858889::1796000838::0::1::::JuiceeJellyWobbleEffect<>JuiceeEffect<><>0<>1<><>::
+jiggle_physics_effect.gd::GDScript::2856511393854979258::1796000838::0::1::::JuiceeJigglePhysicsEffect<>JuiceeEffect<><>0<>1<><>::
+juicee_effect.gd::GDScript::2364052179279850967::1796000838::0::1::::JuiceeEffect<>Resource<><>0<>1<><>::
+knockback_effect.gd::GDScript::2469640088649975075::1796000838::0::1::::JuiceeKnockbackEffect<>JuiceeEffect<><>0<>1<><>::
+lens_distortion_effect.gd::GDScript::7094251080409720221::1796000838::0::1::::JuiceeLensDistortionEffect<>JuiceeEffect<><>0<>1<><>::
+light_3d_effect.gd::GDScript::8324801954350187809::1796000838::0::1::::JuiceeLight3DEffect<>JuiceeEffect<><>0<>1<><>::
+light_flash_effect.gd::GDScript::4091288622069874034::1796000838::0::1::::JuiceeLightFlashEffect<>JuiceeEffect<><>0<>1<><>::
+low_pass_effect.gd::GDScript::7730322405031394633::1796000838::0::1::::JuiceeLowPassEffect<>JuiceeEffect<><>0<>1<><>::
+material_3d_effect.gd::GDScript::4762276131026162289::1796000838::0::1::::JuiceeMaterial3DEffect<>JuiceeEffect<><>0<>1<><>::
+modulate_effect.gd::GDScript::5140314758867667480::1796000838::0::1::::JuiceeModulateEffect<>JuiceeEffect<><>0<>1<><>::
+music_duck_effect.gd::GDScript::5729957272745240810::1796000838::0::1::::JuiceeMusicDuckEffect<>JuiceeEffect<><>0<>1<><>::
+number_count_effect.gd::GDScript::7962542739023020166::1796000838::0::1::::JuiceeNumberCountEffect<>JuiceeEffect<><>0<>1<><>::
+outline_effect.gd::GDScript::8291919967521541677::1796000838::0::1::::JuiceeOutlineEffect<>JuiceeEffect<><>0<>1<><>::
+particle_effect.gd::GDScript::3762523923593420452::1796000838::0::1::::JuiceeParticleEffect<>JuiceeEffect<><>0<>1<><>::
+pitch_shift_effect.gd::GDScript::4893720407222488952::1796000838::0::1::::JuiceePitchShiftEffect<>JuiceeEffect<><>0<>1<><>::
+pixelate_effect.gd::GDScript::4088672219433258431::1796000838::0::1::::JuiceePixelateEffect<>JuiceeEffect<><>0<>1<><>::
+pop_in_effect.gd::GDScript::4087885188662543765::1796000838::0::1::::JuiceePopInEffect<>JuiceeEffect<><>0<>1<><>::
+position_3d_effect.gd::GDScript::5503569969500959436::1796000838::0::1::::JuiceePosition3DEffect<>JuiceeEffect<><>0<>1<><>::
+position_effect.gd::GDScript::4469309692886650490::1796000838::0::1::::JuiceePositionEffect<>JuiceeEffect<><>0<>1<><>::
+proc_sound_effect.gd::GDScript::1642998365023243831::1796000838::0::1::::JuiceeProcSoundEffect<>JuiceeEffect<><>0<>1<><>::
+property_tween_effect.gd::GDScript::8922966814479106495::1796000838::0::1::::JuiceePropertyTweenEffect<>JuiceeEffect<><>0<>1<><>::
+pulse_effect.gd::GDScript::5686326885005090474::1796000838::0::1::::JuiceePulseEffect<>JuiceeEffect<><>0<>1<><>::
+radial_blur_effect.gd::GDScript::5740932690597490565::1796000838::0::1::::JuiceeRadialBlurEffect<>JuiceeEffect<><>0<>1<><>::
+recoil_effect.gd::GDScript::2533280968329280616::1796000838::0::1::::JuiceeRecoilEffect<>JuiceeEffect<><>0<>1<><>::
+reverb_effect.gd::GDScript::4006162257349291718::1796000838::0::1::::JuiceeReverbEffect<>JuiceeEffect<><>0<>1<><>::
+rich_text_emphasis_effect.gd::GDScript::5666128021827248747::1796000838::0::1::::JuiceeRichTextEmphasisEffect<>JuiceeEffect<><>0<>1<><>::
+rotation_3d_effect.gd::GDScript::4399088116174561106::1796000838::0::1::::JuiceeRotation3DEffect<>JuiceeEffect<><>0<>1<><>::
+rotation_effect.gd::GDScript::3430868543109023687::1796000838::0::1::::JuiceeRotationEffect<>JuiceeEffect<><>0<>1<><>::
+rumble_effect.gd::GDScript::4225913246201388807::1796000839::0::1::::JuiceeRumbleEffect<>JuiceeEffect<><>0<>1<><>::
+scale_3d_effect.gd::GDScript::3534846546004356963::1796000839::0::1::::JuiceeScale3DEffect<>JuiceeEffect<><>0<>1<><>::
+scale_effect.gd::GDScript::5613806655447732428::1796000839::0::1::::JuiceeScaleEffect<>JuiceeEffect<><>0<>1<><>::
+scan_lines_effect.gd::GDScript::5646761422677164287::1796000839::0::1::::JuiceeScanLinesEffect<>JuiceeEffect<><>0<>1<><>::
+screen_tint_effect.gd::GDScript::2529915514538413255::1796000839::0::1::::JuiceeScreenTintEffect<>JuiceeEffect<><>0<>1<><>::
+screen_wipe_effect.gd::GDScript::5084824597911391104::1796000839::0::1::::JuiceeScreenWipeEffect<>JuiceeEffect<><>0<>1<><>::
+sequence_effect.gd::GDScript::2662287538568177707::1796000839::0::1::::JuiceeSequenceEffect<>JuiceeEffect<><>0<>1<><>::
+set_active_effect.gd::GDScript::1475584758965458533::1796000839::0::1::::JuiceeSetActiveEffect<>JuiceeEffect<><>0<>1<><>::
+set_property_effect.gd::GDScript::9179969863152035978::1796000839::0::1::::JuiceeSetPropertyEffect<>JuiceeEffect<><>0<>1<><>::
+shader_parameter_effect.gd::GDScript::1173396907733738729::1796000839::0::1::::JuiceeShaderParameterEffect<>JuiceeEffect<><>0<>1<><>::
+shake_3d_effect.gd::GDScript::8098117709234046458::1796000839::0::1::::JuiceeShake3DEffect<>JuiceeEffect<><>0<>1<><>::
+shake_control_effect.gd::GDScript::2238787823422137832::1796000839::0::1::::JuiceeShakeControlEffect<>JuiceeEffect<><>0<>1<><>::
+shake_effect.gd::GDScript::8927605088853966984::1796000839::0::1::::JuiceeShakeEffect<>JuiceeEffect<><>0<>1<><>::
+shockwave_effect.gd::GDScript::64339074410902565::1796000839::0::1::::JuiceeShockwaveEffect<>JuiceeEffect<><>0<>1<><>::
+size_delta_effect.gd::GDScript::7436372564372655362::1796000839::0::1::::JuiceeSizeDeltaEffect<>JuiceeEffect<><>0<>1<><>::
+slash_arc_effect.gd::GDScript::4050551939161049445::1796000839::0::1::::JuiceeSlashArcEffect<>JuiceeEffect<><>0<>1<><>::
+sound_effect.gd::GDScript::4688227196610549794::1796000839::0::1::::JuiceeSoundEffect<>JuiceeEffect<><>0<>1<><>::
+sparkle_effect.gd::GDScript::5945950090979621544::1796000839::0::1::::JuiceeSparkleEffect<>JuiceeEffect<><>0<>1<><>::
+speed_lines_effect.gd::GDScript::3529990268751932085::1796000839::0::1::::JuiceeSpeedLinesEffect<>JuiceeEffect<><>0<>1<><>::
+spin_effect.gd::GDScript::1167879970535555127::1796000839::0::1::::JuiceeSpinEffect<>JuiceeEffect<><>0<>1<><>::
+spring_effect.gd::GDScript::6081866274219019852::1796000839::0::1::::JuiceeSpringEffect<>JuiceeEffect<><>0<>1<><>::
+sprite_bob_effect.gd::GDScript::113537539293237567::1796000839::0::1::::JuiceeSpriteBobEffect<>JuiceeEffect<><>0<>1<><>::
+squash_land_effect.gd::GDScript::1077359173258359576::1796000839::0::1::::JuiceeSquashLandEffect<>JuiceeEffect<><>0<>1<><>::
+stretch_effect.gd::GDScript::2405874252934983005::1796000839::0::1::::JuiceeStretchEffect<>JuiceeEffect<><>0<>1<><>::
+strobe_light_effect.gd::GDScript::6626224416417901034::1796000839::0::1::::JuiceeStrobeLightEffect<>JuiceeEffect<><>0<>1<><>::
+stutter_effect.gd::GDScript::4794879488613663496::1796000839::0::1::::JuiceeStutterEffect<>JuiceeEffect<><>0<>1<><>::
+sway_effect.gd::GDScript::7705289540608944740::1796000839::0::1::::JuiceeSwayEffect<>JuiceeEffect<><>0<>1<><>::
+text_scramble_effect.gd::GDScript::8077731576561986497::1796000839::0::1::::JuiceeTextScrambleEffect<>JuiceeEffect<><>0<>1<><>::
+text_wobble_effect.gd::GDScript::706152571912080939::1796000839::0::1::::JuiceeTextWobbleEffect<>JuiceeEffect<><>0<>1<><>::
+time_scale_ramp_effect.gd::GDScript::6516855688278928532::1796000839::0::1::::JuiceeTimeScaleRampEffect<>JuiceeEffect<><>0<>1<><>::
+tonemap_effect.gd::GDScript::3959408412524020223::1796000839::0::1::::JuiceeTonemapEffect<>JuiceeEffect<><>0<>1<><>::
+trail_effect.gd::GDScript::4812493347956496259::1796000839::0::1::::JuiceeTrailEffect<>JuiceeEffect<><>0<>1<><>::
+tremolo_effect.gd::GDScript::6417120519138792002::1796000839::0::1::::JuiceeTremoloEffect<>JuiceeEffect<><>0<>1<><>::
+typewriter_effect.gd::GDScript::2489581299923182289::1796000839::0::1::::JuiceeTypewriterEffect<>JuiceeEffect<><>0<>1<><>::
+vignette_effect.gd::GDScript::2025082059071081517::1796000839::0::1::::JuiceeVignetteEffect<>JuiceeEffect<><>0<>1<><>::
+wait_for_input_effect.gd::GDScript::6492689821001549845::1796000839::0::1::::JuiceeWaitForInputEffect<>JuiceeEffect<><>0<>1<><>::
+wiggle_effect.gd::GDScript::484065621953656072::1796000839::0::1::::JuiceeWiggleEffect<>JuiceeEffect<><>0<>1<><>::
+wobble_rotation_effect.gd::GDScript::886718634953641657::1796000839::0::1::::JuiceeWobbleRotationEffect<>JuiceeEffect<><>0<>1<><>::
+zoom_effect.gd::GDScript::1241996932433026351::1796000839::0::1::::JuiceeZoomEffect<>JuiceeEffect<><>0<>1<><>::
+zoom_pulse_effect.gd::GDScript::5398523134969875184::1796000839::0::1::::JuiceeZoomPulseEffect<>JuiceeEffect<><>0<>1<><>::
+::res://addons/juicee/graph/::1796000840
+juicee_graph_node_data.gd::GDScript::4617212610072133583::1796000840::0::1::::JuiceeGraphNodeData<>Resource<><>0<>1<><>::
+juicee_graph_player.gd::GDScript::3951877173575752167::1796000840::0::1::::JuiceeGraphPlayer<>Node<><>0<>0<><>::
+juicee_graph_resource.gd::GDScript::817900861420835482::1796000840::0::1::::JuiceeGraphResource<>Resource<><>0<>1<><>::
+::res://addons/juicee/icons/::1796000841
+2dtag.svg::CompressedTexture2D::3174099340616356119::1796000840::1796000841::1::::<><><>0<>0<>35eb22fd1c5d0807247faf18102ad876<>res://.godot/imported/2dtag.svg-8cd421ed4788b73da8322a25f470ec34.ctex::
+3dtag.svg::CompressedTexture2D::2239002768319476630::1796000840::1796000841::1::::<><><>0<>0<>1b6575128064ee7ffc1f8b1d169cacb4<>res://.godot/imported/3dtag.svg-7ebb23d960b5e0803bfacc96547787f2.ctex::
+bounce.svg::CompressedTexture2D::3869752034414917022::1796000840::1796000841::1::::<><><>0<>0<>72a6bff9629295dd3bfdee7fe050770e<>res://.godot/imported/bounce.svg-07e14fdb5c6d593b2033d5e8ed9cc075.ctex::
+camera2dtag.svg::CompressedTexture2D::5384624926818732364::1796000840::1796000841::1::::<><><>0<>0<>7e4b1e81a4380f0fc9f44651f55db8df<>res://.godot/imported/camera2dtag.svg-c46ed272a4dc2a2023848745467f46ae.ctex::
+camera3dtag.svg::CompressedTexture2D::6923662250975691750::1796000840::1796000841::1::::<><><>0<>0<>6e02fad65588cdb4f3a64477d426ade0<>res://.godot/imported/camera3dtag.svg-fa8175a83a77ebcb64cfcc72211aa3a9.ctex::
+juicee_player.svg::CompressedTexture2D::7680062454330365305::1796000840::1796000841::1::::<><><>0<>0<>5e357e15c485064957bd16a3e02856b3<>res://.godot/imported/juicee_player.svg-7b9d7087b3624cc9d46d70e9446a163b.ctex::
+juicee_resource.svg::CompressedTexture2D::2546018515995220241::1796000840::1796000841::1::::<><><>0<>0<>c57d110837250c20cbf761d9d67736cf<>res://.godot/imported/juicee_resource.svg-360fa32f848853806ed819668d0597dc.ctex::
+loop.svg::CompressedTexture2D::4861958226808194575::1796000840::1796000841::1::::<><><>0<>0<>cb0ad32e6d571728ce9c1e4905095ca5<>res://.godot/imported/loop.svg-b168f6a656a23e43380954d4ec8cd543.ctex::
+object2dtag.svg::CompressedTexture2D::4879008756238830227::1796000840::1796000841::1::::<><><>0<>0<>bf015743ed7d5c01b927a1d2fec3dc06<>res://.godot/imported/object2dtag.svg-1ba93cc9201175a74d4c88444c03a46f.ctex::
+object3dtag.svg::CompressedTexture2D::2422536178026940146::1796000840::1796000841::1::::<><><>0<>0<>67e465d7ae20fffb4c4508c45f60bb95<>res://.godot/imported/object3dtag.svg-a684e984e2089a7b9174659fdb3055d6.ctex::
+random.svg::CompressedTexture2D::145403534940061217::1796000840::1796000841::1::::<><><>0<>0<>46c46097f9376d5228b29e5745372cc9<>res://.godot/imported/random.svg-3cd171da1ea5cc32d177377cd5fc81c3.ctex::
+screen2dtag.svg::CompressedTexture2D::1893616918642791896::1796000840::1796000841::1::::<><><>0<>0<>f7d4b0795437892c1f7afa060bc69337<>res://.godot/imported/screen2dtag.svg-3d1fd0da6651aa9b07b746b76e4ff385.ctex::
+split.svg::CompressedTexture2D::2846245994548783925::1796000840::1796000841::1::::<><><>0<>0<>42c01e6d74fa5089b974bb83b178b211<>res://.godot/imported/split.svg-7e294d2c0e428155857bd60287edbaae.ctex::
+trigger.svg::CompressedTexture2D::1271976478748535669::1796000840::1796000841::1::::<><><>0<>0<>f9fe954fa4f0a15e65a081aa0705aa9d<>res://.godot/imported/trigger.svg-bcd04fc841891c3c1897074b78a98d55.ctex::
+::res://addons/juicee/shaders/::1796000840
+blur.gdshader::Shader::3573931863471860654::1796000840::0::1::::<><><>0<>0<><>::
+chromatic.gdshader::Shader::9121584743291716779::1796000840::0::1::::<><><>0<>0<><>::
+color_grade.gdshader::Shader::475213665891908258::1796000840::0::1::::<><><>0<>0<><>::
+film_grain.gdshader::Shader::4812619791307356299::1796000840::0::1::::<><><>0<>0<><>::
+glitch.gdshader::Shader::6127894297276898100::1796000840::0::1::::<><><>0<>0<><>::
+lens_distortion.gdshader::Shader::8812379278152114411::1796000840::0::1::::<><><>0<>0<><>::
+outline.gdshader::Shader::7794979483552224817::1796000840::0::1::::<><><>0<>0<><>::
+pixelate.gdshader::Shader::6917981281082003253::1796000840::0::1::::<><><>0<>0<><>::
+radial_blur.gdshader::Shader::5335435452467803069::1796000840::0::1::::<><><>0<>0<><>::
+scanlines.gdshader::Shader::240675652398989269::1796000840::0::1::::<><><>0<>0<><>::
+shockwave.gdshader::Shader::5183074292488178304::1796000840::0::1::::<><><>0<>0<><>::
+speed_lines.gdshader::Shader::8502559892228623804::1796000840::0::1::::<><><>0<>0<><>::
+vignette.gdshader::Shader::2336392298990515369::1796000840::0::1::::<><><>0<>0<><>::
+::res://addons/juicee/ui/::1796000840
+accessibility_settings.tscn::PackedScene::-1::1796000840::0::1::::<><><>0<>0<><>::res://addons/juicee/ui/juicee_accessibility_panel.gd
+juicee_accessibility_panel.gd::GDScript::8981375993861650809::1796000840::0::1::::JuiceeAccessibilityPanel<>VBoxContainer<><>0<>1<><>::
+::res://addons/saltmire_juice/::1796258336
+damage_number.gd::GDScript::6063741374488912155::1795989592::0::1::::<>Node2D<><>0<>0<><>::
+jugglernaut enemy-3.png.png::CompressedTexture2D::2927069407360310612::1796258336::1796258336::1::::<><><>0<>0<>d55c422fee730552f1373bb22933d333<>res://.godot/imported/jugglernaut enemy-3.png.png-c0f6144e0ed979954e10363f355fb06d.ctex::
+juice.gd::GDScript::4851062440654732972::1796176135::0::1::::<>Node<><>0<>0<><>::
+LICENSE.txt::TextFile::-1::1795989592::0::1::::<><><>0<>0<><>::
+plugin.cfg::TextFile::-1::1796175730::0::1::::<><><>0<>0<><>::
+plugin.gd::GDScript::4581697706385263713::1795989592::0::1::::<>EditorPlugin<><>0<>1<><>::
+README.md::TextFile::-1::1795989592::0::1::::<><><>0<>0<><>::
+::res://addons/saltmire_juice/demo/::1795989592
+demo.gd::GDScript::3311883901560555748::1795989592::0::1::::<>Node2D<><>0<>0<><>::
+demo.tscn::PackedScene::-1::1795989592::0::1::::<><><>0<>0<><>::res://addons/saltmire_juice/demo/demo.gd
+::res://art/::1796345130
+BG.png::CompressedTexture2D::8247954163091848642::1795235816::1795235816::1::::<><><>0<>0<>f6a886092cc4c5ca585190c48fd34291<>res://.godot/imported/BG.png-494e2908b948bbcf2238da293ac91579.ctex::
+entity.png::CompressedTexture2D::1144329847068424638::1795235816::1795235816::1::::<><><>0<>0<>808b8d5ee00c62e27b6604d075dcd1d0<>res://.godot/imported/entity.png-55f9e7eb763192cb20ae236407195053.ctex::
+fist highres.png::CompressedTexture2D::1809376760184149605::1795971617::1795971617::1::::<><><>0<>0<>179a086c67bdfecee015a0d49f263a93<>res://.godot/imported/fist highres.png-f0d04af25c5c475b805fd16676a70abe.ctex::
+fist jugglernaut-1.png (1).png::CompressedTexture2D::9115009369726537718::1795830647::1795830648::1::::<><><>0<>0<>c0f3adeb124c3515e13068975e428f34<>res://.godot/imported/fist jugglernaut-1.png (1).png-d6d9d6d447a51ff591605917dea3bbea.ctex::
+fist jugglernaut-1.png.png::CompressedTexture2D::3541885854198473697::1795819885::1795819885::1::::<><><>0<>0<>01ec852c8184ab51efd35863f0d0aab6<>res://.godot/imported/fist jugglernaut-1.png.png-25f5d6a3630580883a7d2bc7db3cda54.ctex::
+JN tile-1.png (1).png::CompressedTexture2D::3602869447180740093::1795838974::1795838974::1::::<><><>0<>0<>817d21ead45026fa6ac0ac8054c6e27e<>res://.godot/imported/JN tile-1.png (1).png-7e28ca22de7dad013aa63a03c92469b4.ctex::
+JN tile-1.png (2).png::CompressedTexture2D::2054551100141553173::1795839142::1795839142::1::::<><><>0<>0<>f5c0f90b66543922ae41a80d756f1d78<>res://.godot/imported/JN tile-1.png (2).png-a4feb78dd35308a3d9f568b0e0b6e906.ctex::
+JN tile-1.png (3).png::CompressedTexture2D::8101092920447565321::1795839355::1795839355::1::::<><><>0<>0<>619dabd61d58724d1b3cc6ee871a3ff4<>res://.godot/imported/JN tile-1.png (3).png-09d5345ae917e403a29126ad2caf0680.ctex::
+JN tile-1.png (4).png::CompressedTexture2D::4986584214054114206::1795839514::1795839514::1::::<><><>0<>0<>df3ac53867ceef50872f141259d79557<>res://.godot/imported/JN tile-1.png (4).png-d38abd2ad55e685ac69b0cf08fca7b9a.ctex::
+JN tile-1.png (6).png::CompressedTexture2D::6573096825241819968::1795997762::1795997762::1::::<><><>0<>0<>4910553b3c9ab1ed162d8dfbe3aba205<>res://.godot/imported/JN tile-1.png (6).png-04a98d737addff6412e4daae1f41b3fc.ctex::
+JN tile-1.png.png::CompressedTexture2D::7515803399896487961::1795838753::1795838754::1::::<><><>0<>0<>30aab5b54a59db195bc7d4a6d1408fb6<>res://.godot/imported/JN tile-1.png.png-14dbd5c9aefa5a8756f6ef6a9f96a353.ctex::
+JN tile-2.png.png::CompressedTexture2D::4196416877534556727::1796344663::1796344678::1::::<><><>0<>0<>0a19ffbb9ad25c3f34abcffb211edf48<>res://.godot/imported/JN tile-2.png.png-9cc198bfbee102f4fa4d587520fb86ff.ctex::
+jugglernaut ball-1.png.png::CompressedTexture2D::1327639431570721591::1795815209::1795815209::1::::<><><>0<>0<>5f997f0de06a022301049af2e9f63f41<>res://.godot/imported/jugglernaut ball-1.png.png-45646305264057f8b380577d314a8a75.ctex::
+jugglernaut ball-2.png.png::CompressedTexture2D::8497802607505051965::1796259974::1796259974::1::::<><><>0<>0<>15159728ac2dc20d8996a6c6dfc772df<>res://.godot/imported/jugglernaut ball-2.png.png-0df4d29669473d8092b04b9dd9ee5fef.ctex::
+jugglernaut ball-3.png.png::CompressedTexture2D::4805871110121166792::1796259975::1796259976::1::::<><><>0<>0<>8a7063fee31d9cf730a51ab2a3809f08<>res://.godot/imported/jugglernaut ball-3.png.png-c984b767f76c21bd49f2fcc879d74c82.ctex::
+jugglernaut enemy-1.png (1).png::CompressedTexture2D::61663167184885441::1795813253::1795813253::1::::<><><>0<>0<>20d3898b320d62002d26928b5cf12649<>res://.godot/imported/jugglernaut enemy-1.png (1).png-e20d6b27a113ee8bc058792d0daa5ea5.ctex::
+jugglernaut enemy-1.png (2).png::CompressedTexture2D::5166103023858237014::1795996272::1795996272::1::::<><><>0<>0<>67a2233707cc7bc13c2d00e6284f2fa2<>res://.godot/imported/jugglernaut enemy-1.png (2).png-c6df69f36a01cbdd811c0e1d2e81a302.ctex::
+jugglernaut enemy-1.png (3).png::CompressedTexture2D::7067185987868932667::1796258338::1796258339::1::::<><><>0<>0<>52d79f0990eeb75175fe83c401f6208f<>res://.godot/imported/jugglernaut enemy-1.png (3).png-28c67dd480c9fae660b2781347e75962.ctex::
+jugglernaut enemy-1.png.png::CompressedTexture2D::843636979517819995::1795813209::1795813209::1::::<><><>0<>0<>075bd04df10364583f3cac26fe906612<>res://.godot/imported/jugglernaut enemy-1.png.png-db0ff9729415f92b54802077af2f413f.ctex::
+jugglernaut enemy-3.png (1).png::CompressedTexture2D::5567817924642406741::1796258358::1796258359::1::::<><><>0<>0<>b5c0b9045a3f3420d1c9b5999ba980ca<>res://.godot/imported/jugglernaut enemy-3.png (1).png-4d3a9bd51a4424d617bc2337d5698117.ctex::
+jugglernaut player-1.png (2).png::CompressedTexture2D::2132337250272311891::1795812382::1795812382::1::::<><><>0<>0<>a3100474ea882499ce6b44fd28ccf75f<>res://.godot/imported/jugglernaut player-1.png (2).png-0307be3e9d196a06c8fbfed1c6153373.ctex::
+jugglernaut player-2.png.png::CompressedTexture2D::7432587299199969222::1796080431::1796080431::1::::<><><>0<>0<>8e5f652b1fab6e67063abd18ebcbe510<>res://.godot/imported/jugglernaut player-2.png.png-623556ead1563fb28fd0d99fd5947067.ctex::
+jugglernaut player-3.png.png::CompressedTexture2D::6463357012205988775::1796080427::1796080428::1::::<><><>0<>0<>43086874672e525652782aea4545b1ec<>res://.godot/imported/jugglernaut player-3.png.png-1e6cb9a250fc98aaebde463e3bfe9e47.ctex::
+JUGGLERNAUT TITLE SCREEN.jpg::CompressedTexture2D::5919003581470210291::1795888390::1795888391::1::::<><><>0<>0<>a74f609e324e7ca4966ed25ec986b4b8<>res://.godot/imported/JUGGLERNAUT TITLE SCREEN.jpg-380266f61135cb6e4a2acba5550710ae.ctex::
+paddle 1-1.png.png::CompressedTexture2D::7346236573808502393::1795815940::1795815940::1::::<><><>0<>0<>778220d4dccf0834938f447d73b7cda1<>res://.godot/imported/paddle 1-1.png.png-5d835449163c32a4341e3719526c9e9d.ctex::
+paddle 2-1.png.png::CompressedTexture2D::8669259819795562094::1795815943::1795815943::1::::<><><>0<>0<>6876a313236c70a38bc61c9d870723e6<>res://.godot/imported/paddle 2-1.png.png-128e5a9e1dc8b6d304edfe3e582ea5ee.ctex::
+pickupCoin.wav::AudioStreamWAV::6730900299729302124::1796345129::1796345130::1::::<><><>0<>0<>676c28078222aac01e2c142f5413a599<>res://.godot/imported/pickupCoin.wav-1982fdde44368cdbc3bb70e6b5a2a35a.sample::
+slash.png::CompressedTexture2D::2150685680696696357::1795235816::1795235816::1::::<><><>0<>0<>320054838544411236effeb942d6c70d<>res://.godot/imported/slash.png-457d2224d27d2662b226187b95e5a817.ctex::
+sword.png::CompressedTexture2D::2851301698575316721::1795235816::1795235816::1::::<><><>0<>0<>a7a4ecd79a0f485776b66e89b219670d<>res://.godot/imported/sword.png-ea40eb2819360210d62e8bc46b5a2af4.ctex::
+Ticketing.ttf::FontFile::1440939320797882713::1795888469::1795888469::1::::<><><>0<>0<>af9c66b49e601fd4d0bfeb0b0b1c0529<>res://.godot/imported/Ticketing.ttf-bf6ce5b2fd2175a7f8541da14c28457f.fontdata::
+tileset.png::CompressedTexture2D::4611019037859329191::1795398642::1795398643::1::::<><><>0<>0<>4640ee4b6e55b569ccee4b569b1c6c5f<>res://.godot/imported/tileset.png-9a7aa93aa20d6fc1a677061e224b6b5b.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/::1795234214
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Blue/::1795234214
+death.png::CompressedTexture2D::4704728183221571672::1795234213::1795234214::1::::<><><>0<>0<>d7b40de4286955fe8942f5447973239f<>res://.godot/imported/death.png-be9b0311e5767530f6e9af4f209ccfe5.ctex::
+hurt.png::CompressedTexture2D::4543355449335368227::1795234213::1795234214::1::::<><><>0<>0<>c0b67bdddd61a6d5af0f6c6ca9a5d618<>res://.godot/imported/hurt.png-53c7e8852497e05c0b4956043c75eb23.ctex::
+idle.png::CompressedTexture2D::4342622582862706645::1795234213::1795234214::1::::<><><>0<>0<>53c1c8fc2f33a9aea40eb8bf20d59562<>res://.godot/imported/idle.png-e4218be8f9b337b389f01e42d0ed8426.ctex::
+portrait.png::CompressedTexture2D::484515409990004281::1795234213::1795234214::1::::<><><>0<>0<>9351502c5e096fe463e443c35c0a8ff3<>res://.godot/imported/portrait.png-9ab1083a59de682fa845f5d7defaa208.ctex::
+walk.png::CompressedTexture2D::7069504783750862707::1795234213::1795234214::1::::<><><>0<>0<>f2f57384519fff65dd5302b7c31bd0bd<>res://.godot/imported/walk.png-917334f81f57acb506e4467354c4065d.ctex::
+water_hurt.png::CompressedTexture2D::1361308840403702136::1795234213::1795234214::1::::<><><>0<>0<>a867d4de34bc4c84a7eb5aa0b380a40c<>res://.godot/imported/water_hurt.png-adf055efa9a0c4c0d0f973cdd489b728.ctex::
+water_idle.png::CompressedTexture2D::4584817017905397322::1795234213::1795234214::1::::<><><>0<>0<>16294714ec3e1e4a3230c5500d35971e<>res://.godot/imported/water_idle.png-57a16ed387dd450dfabc1b98abe97c39.ctex::
+water_sink.png::CompressedTexture2D::7079015192733708532::1795234213::1795234214::1::::<><><>0<>0<>ce916321f5ca90c4062aae4429e4f261<>res://.godot/imported/water_sink.png-002fd0e25bfa8318fdb9b4d3d6ac8b35.ctex::
+water_swim.png::CompressedTexture2D::5196837267912104750::1795234213::1795234214::1::::<><><>0<>0<>363c319a2b335597f30abc95c4170a73<>res://.godot/imported/water_swim.png-9d1e5ff5abab1432cd1ae6c9a6dbade7.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Blue/_aseprite/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Blue/_shadow/::1795234214
+shadow_death.png::CompressedTexture2D::5915432572341210089::1795234213::1795234214::1::::<><><>0<>0<>a5547b7759c7714985aedd347b6d6515<>res://.godot/imported/shadow_death.png-f5af19e3fb62fea5a17c9b5ece396217.ctex::
+shadow_static.png::CompressedTexture2D::8952448415796265229::1795234213::1795234214::1::::<><><>0<>0<>90a89bf42580f31975a8c7ab19300914<>res://.godot/imported/shadow_static.png-8ff7f41881214e2d9efc1254e1a04ecb.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Default/::1795234214
+death.png::CompressedTexture2D::6174879177478452216::1795234213::1795234214::1::::<><><>0<>0<>ed4d6bce796cdf9c02c547e7826ad738<>res://.godot/imported/death.png-9c99b95a11def2283301867ecc8bb955.ctex::
+hurt.png::CompressedTexture2D::1096969086077505649::1795234213::1795234214::1::::<><><>0<>0<>e10d5465e48d91b3fa50698f62fbc29f<>res://.godot/imported/hurt.png-186541d29408fc5074c4f58591525962.ctex::
+idle.png::CompressedTexture2D::4077237184877432128::1795234213::1795234214::1::::<><><>0<>0<>55edeec11d597eba83175ea5761eafd3<>res://.godot/imported/idle.png-2a535280ac0679780c20c567f21aa282.ctex::
+portrait.png::CompressedTexture2D::6338096836031529058::1795234213::1795234214::1::::<><><>0<>0<>e402350cfa04dff951badcff1613be82<>res://.godot/imported/portrait.png-88d08ced142c56ba14ff2d38a7a24bc8.ctex::
+walk.png::CompressedTexture2D::7276255990077743013::1795234213::1795234214::1::::<><><>0<>0<>0a15b7b926357c620bac7ba03e5da0c1<>res://.godot/imported/walk.png-61d5bfa4c6cfb67f66a4003d4cb6aeef.ctex::
+water_hurt.png::CompressedTexture2D::7306862689157459122::1795234213::1795234214::1::::<><><>0<>0<>399261e32f045732f16c09d6c429aa7d<>res://.godot/imported/water_hurt.png-06022940838d1b33598d38f883f3871d.ctex::
+water_idle.png::CompressedTexture2D::6953101258996683645::1795234213::1795234214::1::::<><><>0<>0<>9b416099ea6c76da7410bc302a977af7<>res://.godot/imported/water_idle.png-d3405347a48f04dab551e5884f58142d.ctex::
+water_sink.png::CompressedTexture2D::1521646423030273329::1795234213::1795234214::1::::<><><>0<>0<>a05bf0bda19a0a3ba7fddcc7d1412109<>res://.godot/imported/water_sink.png-b7a9d9b19b4674fd6a689cf641c06e4b.ctex::
+water_swim.png::CompressedTexture2D::6105332802616035041::1795234213::1795234214::1::::<><><>0<>0<>567fbaa0a18bd6cf72895bc0c1adefc9<>res://.godot/imported/water_swim.png-e0f92fc894296fe867cdda846757eb4c.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Default/_aseprite/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Default/_shadow/::1795234214
+shadow_death.png::CompressedTexture2D::5049224696912697175::1795234213::1795234214::1::::<><><>0<>0<>4f6f92212470c43216527503f418d550<>res://.godot/imported/shadow_death.png-56b5546e1c7c81d726b63ab8434e7bcc.ctex::
+shadow_static.png::CompressedTexture2D::5580268020186728479::1795234213::1795234214::1::::<><><>0<>0<>a9653d1aeedac3089d2f90e912386fac<>res://.godot/imported/shadow_static.png-0de327579856496c2c1b3ded21f9b6d6.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Green/::1795234214
+death.png::CompressedTexture2D::6063191032499120869::1795234213::1795234214::1::::<><><>0<>0<>b2e2a71a0fe3783db4aa24029f805052<>res://.godot/imported/death.png-220df0734733403ae85fbf4c5ecf14a9.ctex::
+hurt.png::CompressedTexture2D::6833931364742981341::1795234213::1795234214::1::::<><><>0<>0<>c6c93ceccdaca5237005328be17804cf<>res://.godot/imported/hurt.png-e69851f468c826cf01139efa3b8ddd27.ctex::
+idle.png::CompressedTexture2D::69199419341719012::1795234213::1795234214::1::::<><><>0<>0<>1e23f330348bbb090083811a60a07a8c<>res://.godot/imported/idle.png-9ddceb7853e0a796a1e09fa143ce4d46.ctex::
+portrait.png::CompressedTexture2D::6480472601594795849::1795234213::1795234214::1::::<><><>0<>0<>740a4196c83711b698e14687ac84b522<>res://.godot/imported/portrait.png-b93bd15af884ac16288a902bcc126e23.ctex::
+walk.png::CompressedTexture2D::3178779871132394826::1795234213::1795234214::1::::<><><>0<>0<>b17aab70c367c2958b8472ef61580ed8<>res://.godot/imported/walk.png-ef2d8488f063a401ae10d7a731537b11.ctex::
+water_hurt.png::CompressedTexture2D::1991650689020458376::1795234213::1795234214::1::::<><><>0<>0<>2508e030c9f59c01b443cdf992e35f52<>res://.godot/imported/water_hurt.png-38e5c99d5d1599343049f5ba7b13567c.ctex::
+water_idle.png::CompressedTexture2D::8495441442053756773::1795234213::1795234214::1::::<><><>0<>0<>f7314741b82fadc9c8ab88e0653fb760<>res://.godot/imported/water_idle.png-ecb6a9e13b1cc8ec40f434d088718c80.ctex::
+water_sink.png::CompressedTexture2D::4231933335080064954::1795234213::1795234214::1::::<><><>0<>0<>8c763b13852f097ed58dae63d9c9f406<>res://.godot/imported/water_sink.png-a75448b5c4e3b9c7221751275e79d719.ctex::
+water_swim.png::CompressedTexture2D::2286525256614903375::1795234213::1795234214::1::::<><><>0<>0<>a33eb8d0528121735315d72786d6498a<>res://.godot/imported/water_swim.png-46d6173d7b79daef65513cf7405aca38.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Green/_aseprite/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Green/_shadow/::1795234214
+shadow_death.png::CompressedTexture2D::2397400933062852636::1795234213::1795234214::1::::<><><>0<>0<>e7b578c609cc87259add8abc8ec71bac<>res://.godot/imported/shadow_death.png-310c409c91b7b5e661a71914a4aa2fdb.ctex::
+shadow_static.png::CompressedTexture2D::3529879556315059669::1795234213::1795234214::1::::<><><>0<>0<>38933535d672ddb1bcb9a6009d5e53dd<>res://.godot/imported/shadow_static.png-49c3db408eb9d09ecfeb05628c465612.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Red/::1795235797
+death.png::CompressedTexture2D::2665849189935332525::1795234213::1795234214::1::::<><><>0<>0<>dfa9587ce68278282896fcd576122127<>res://.godot/imported/death.png-0b4b6988e0964d27a420753e2be39388.ctex::
+hurt.png::CompressedTexture2D::6640582543374925315::1795234213::1795234214::1::::<><><>0<>0<>988c371649e5270a72d0ef5ded64c283<>res://.godot/imported/hurt.png-30fbbe609b48607740aca2adfe412dd7.ctex::
+idle.png::CompressedTexture2D::6803566442551492770::1795234213::1795234214::1::::<><><>0<>0<>687d1cca6e84037ed467b53a518637eb<>res://.godot/imported/idle.png-3cafb7fdac935f08b01fe3e07e223272.ctex::
+portrait.png::CompressedTexture2D::1389270264277754671::1795234213::1795234214::1::::<><><>0<>0<>db1ec708a5df82f6341f6acefcb10794<>res://.godot/imported/portrait.png-262f4dab86ffd9706215cd02fcad4a5b.ctex::
+walk.png::CompressedTexture2D::4491948440744003125::1795234213::1795234214::1::::<><><>0<>0<>61f45c5afceaee1f0229218f7a477c37<>res://.godot/imported/walk.png-372183b2a55110b2dca42391c819048f.ctex::
+water_hurt.png::CompressedTexture2D::3809075908026485629::1795234213::1795234214::1::::<><><>0<>0<>5ebac2418f6a4d0e355b926c7b208432<>res://.godot/imported/water_hurt.png-1915dacc142445cb9eb9fd27c2ded99a.ctex::
+water_idle.png::CompressedTexture2D::1128166589910884814::1795234213::1795234214::1::::<><><>0<>0<>e2ef21bcbb20d460cdd7a3f531a33e9b<>res://.godot/imported/water_idle.png-38f4c449021eaeb2544f7a6cd0029c6b.ctex::
+water_sink.png::CompressedTexture2D::996208915655912475::1795234213::1795234214::1::::<><><>0<>0<>cb7fccee8657e3b8ac07d245229f2293<>res://.godot/imported/water_sink.png-c33826379d753c9eb67a7d400996724e.ctex::
+water_swim.png::CompressedTexture2D::1633333175106130946::1795234213::1795234214::1::::<><><>0<>0<>113f8261618c67ad7081840663035bb5<>res://.godot/imported/water_swim.png-5b23d3903035b63550ea3c7c0a16fbe5.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Red/_aseprite/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Red/_shadow/::1795234214
+shadow_death.png::CompressedTexture2D::3022253929164668526::1795234213::1795234214::1::::<><><>0<>0<>714d230e257840cff11dab57e103df33<>res://.godot/imported/shadow_death.png-56a52d3a94fb2cdd0d6e9177c0aaa002.ctex::
+shadow_static.png::CompressedTexture2D::7084198947134726857::1795234213::1795234214::1::::<><><>0<>0<>8444373fc864f4473de10ebea8338c9e<>res://.godot/imported/shadow_static.png-cf1cc335e17d2674187561cb852c9379.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Red/art/::1795235798
+BG.png::CompressedTexture2D::4961021672995366941::1795235797::1795235798::1::::<><><>0<>0<>24e2dd17d59e0d3ba3a5d8ef50e9bef4<>res://.godot/imported/BG.png-20348c05b03729a6806e61616f374bc0.ctex::
+entity.png::CompressedTexture2D::1328825253754155777::1795235797::1795235798::1::::<><><>0<>0<>7e1b5d124b2281ee9cb7d0a19b5b19b2<>res://.godot/imported/entity.png-1aef29afab6bdacbb1cec1252e34601e.ctex::
+slash.png::CompressedTexture2D::700761770730038949::1795235797::1795235798::1::::<><><>0<>0<>30eb9f419aa0095a091206036b170e5a<>res://.godot/imported/slash.png-8035405a534160d0a85f18639529f02a.ctex::
+sword.png::CompressedTexture2D::1969678676246287851::1795235797::1795235798::1::::<><><>0<>0<>4440ba10242e249081242ab16e383c90<>res://.godot/imported/sword.png-eb8bdd09b2be4a5222259a268b8b3d74.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Yellow/::1795234214
+death.png::CompressedTexture2D::5199578505017158952::1795234213::1795234214::1::::<><><>0<>0<>ee7d7bcbaf847b6836b258d3d3636348<>res://.godot/imported/death.png-d4c92a34d0af83a1536083b4fe22b28a.ctex::
+hurt.png::CompressedTexture2D::6284081794861212203::1795234213::1795234214::1::::<><><>0<>0<>04ac71e147f55520be72c7db386a71ba<>res://.godot/imported/hurt.png-cbd5b9646b35fc01b9d0071c972c1662.ctex::
+idle.png::CompressedTexture2D::3026787377451806296::1795234213::1795234214::1::::<><><>0<>0<>60aa3d6d7fb2134b32ae9c668a7e97f6<>res://.godot/imported/idle.png-72bd19cba092339ea6d03f9b68d86317.ctex::
+portrait.png::CompressedTexture2D::220772492492746946::1795234213::1795234214::1::::<><><>0<>0<>476051dd3d73a236a39130353661eba5<>res://.godot/imported/portrait.png-82a58298cfcb33c0798d1b0b144deed4.ctex::
+walk.png::CompressedTexture2D::945800281400052398::1795234213::1795234214::1::::<><><>0<>0<>533e3f145c84b184e4dd1ba512542528<>res://.godot/imported/walk.png-d9b59aa0a0d5d2eea1d6f6aceea1f57e.ctex::
+water_hurt.png::CompressedTexture2D::1944687323584710669::1795234213::1795234214::1::::<><><>0<>0<>a01c2bcfac54f7be405dfea4d7a55757<>res://.godot/imported/water_hurt.png-d54ab8da223c5a134cf7da55c6bd1d8b.ctex::
+water_idle.png::CompressedTexture2D::5075500636619611827::1795234213::1795234214::1::::<><><>0<>0<>411d40c07737deced66d4b8e2f1610c9<>res://.godot/imported/water_idle.png-c76c42986bc51ab83dffc55786ef1225.ctex::
+water_sink.png::CompressedTexture2D::4561765499745787107::1795234213::1795234214::1::::<><><>0<>0<>a8e49e55f52cf0a12a353a95540472eb<>res://.godot/imported/water_sink.png-ff7f95d6ab284cb177a5113ab9ff5f12.ctex::
+water_swim.png::CompressedTexture2D::6228026328405299824::1795234213::1795234214::1::::<><><>0<>0<>ed836e2118df46ed1fb1a9f94ac937aa<>res://.godot/imported/water_swim.png-b3ee247388d59cc3fffb91fde2864fe6.ctex::
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Yellow/_aseprite/::1795234213
+::res://Snoblin_Pixel_RPG_Prototype_Characters/Characters/Prototype_Character/Yellow/_shadow/::1795234214
+shadow_death.png::CompressedTexture2D::7835438110652533066::1795234214::1795234214::1::::<><><>0<>0<>3a83599563aefc0a79939a78190ed351<>res://.godot/imported/shadow_death.png-99776301516488b9f151607dd5d40764.ctex::
+shadow_static.png::CompressedTexture2D::2500328979000278492::1795234214::1795234214::1::::<><><>0<>0<>5719123deeff8b812ebb12f5f4321b08<>res://.godot/imported/shadow_static.png-327643cdc1dd7d9ea79515d3303ea7b0.ctex::
